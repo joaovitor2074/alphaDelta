@@ -1,0 +1,17 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+/* Corrigir custom logo do WordPress */
+.custom-logo-link img {
+    height: 48px;
+    width: auto;
+    max-height: 48px;
+}
