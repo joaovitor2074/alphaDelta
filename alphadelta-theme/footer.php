@@ -20,10 +20,6 @@
                             onerror="this.onerror=null; this.src='<?php echo get_template_directory_uri(); ?>/assets/images/Alpha_delta_2.png'"
                         />
                         <div>
-                            <div class="text-2xl font-bold">
-                                <span class="text-blue-400">Alpha</span>
-                                <span class="text-purple-400">Delta</span>
-                            </div>
                             <div class="text-sm text-gray-400">Soluções Digitais Modernas</div>
                         </div>
                     </div>
@@ -41,20 +37,7 @@
                     </div>
                     
                     <!-- Social Media -->
-                    <div class="flex space-x-3">
-                        <a href="#" class="social-icon-footer bg-gray-800 hover:bg-blue-600" aria-label="Instagram">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="#" class="social-icon-footer bg-gray-800 hover:bg-blue-700" aria-label="Facebook">
-                            <i class="fab fa-facebook-f"></i>
-                        </a>
-                        <a href="#" class="social-icon-footer bg-gray-800 hover:bg-gray-700" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                        <a href="https://wa.me/5586994529292" target="_blank" class="social-icon-footer bg-gray-800 hover:bg-green-600" aria-label="WhatsApp">
-                            <i class="fab fa-whatsapp"></i>
-                        </a>
-                    </div>
+                    
                 </div>
                 
                 <!-- Coluna 2: Links Rápidos -->
@@ -209,7 +192,7 @@
                         <i class="fas fa-envelope text-purple-400 text-xl"></i>
                     </div>
                     <h4 class="font-bold mb-2">E-mail</h4>
-                    <p class="text-gray-400 text-sm">contato@alphadelta.com.br<br>Respondemos em até 24h</p>
+                    <p class="text-gray-400 text-sm">contato@deltasolucao.com<br>Respondemos em até 24h</p>
                 </div>
             </div>
             
@@ -219,7 +202,6 @@
                     <div class="mb-4 md:mb-0 text-center md:text-left">
                         <p class="text-gray-500 text-sm">
                             &copy; <?php echo date('Y'); ?> Delta Soluções Digitais
-                            <span class="block md:inline md:ml-2">CNPJ: 12.345.678/0001-90</span>
                         </p>
                         <p class="text-gray-600 text-xs mt-1">
                             Moderno • Confiável • Acessível • Tecnológico sem complicação

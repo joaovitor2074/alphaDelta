@@ -592,14 +592,13 @@ function is_menu_item_active($item_url, $home_url) {
                     <i class="fab fa-whatsapp"></i>
                     <span>(86) 99452-9292</span>
                 </a>
+                
+            </div>
+            <div class="social-links">
                 <a href="mailto:contato@deltasolucao.com" class="contact-link">
                     <i class="fas fa-envelope"></i>
                     <span>contato@deltasolucao.com</span>
                 </a>
-            </div>
-            <div class="social-links">
-                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
             </div>
         </div>
     </div>
