@@ -170,8 +170,8 @@ function is_menu_item_active($item_url, $home_url) {
 
         .logo-img-container {
             position: relative;
-            width: 200px;
-            height: 80px;
+            width: 140px;
+            height: 55px;
         }
 
         .logo-img {
@@ -588,16 +588,19 @@ function is_menu_item_active($item_url, $home_url) {
     <div class="top-bar">
         <div class="container">
             <div class="contact-info">
-                <a href="https://wa.me/5586994529292" target="_blank" class="contact-link">
-                    <i class="fab fa-whatsapp"></i>
-                    <span>(86) 99452-9292</span>
-                </a>
+                <a href="https://wa.me/558632230619?text=Olá%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações%20😊"
+   onclick="return gtag_report_conversion('https://wa.me/558632230619?text=Olá%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações%20😊');"
+   target="_blank"
+   class="contact-link">
+    <i class="fab fa-whatsapp"></i>
+    <span>(86) 3223-0619</span>
+</a>
                 
             </div>
             <div class="social-links">
-                <a href="mailto:contato@deltasolucao.com" class="contact-link">
+                <a href="mailto:alphadelta.teresina@gmail.com" class="contact-link">
                     <i class="fas fa-envelope"></i>
-                    <span>contato@deltasolucao.com</span>
+                    <span>alphadelta.teresina@gmail.com</span>
                 </a>
             </div>
         </div>
@@ -641,16 +644,23 @@ function is_menu_item_active($item_url, $home_url) {
                 <!-- HEADER ACTIONS -->
                 <div class="header-actions">
                     <!-- BOTÃO WHATSAPP DESKTOP -->
-                    <a href="https://wa.me/5586994529292" target="_blank" class="cta-button-desktop">
-                        <i class="fab fa-whatsapp"></i>
-                        <span>Entrar em Contato</span>
-                    </a>
+                   <a href="https://wa.me/558632230619?text=Olá%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações%20😊"
+   onclick="return gtag_report_conversion('https://wa.me/558632230619?text=Olá%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações%20😊');"
+   target="_blank"
+   class="cta-button-desktop">
+    <i class="fab fa-whatsapp"></i>
+    <span>Entrar em Contato</span>
+</a>
+
 
                     <!-- BOTÃO WHATSAPP MOBILE -->
-                    <a href="https://wa.me/5586994529292" target="_blank" class="cta-button-mobile">
-                        <i class="fab fa-whatsapp"></i>
-                        <div class="whatsapp-dot"></div>
-                    </a>
+                    <a href="https://wa.me/558632230619?text=Olá%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações%20😊"
+   onclick="return gtag_report_conversion('https://wa.me/558632230619?text=Olá%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações%20😊');"
+   target="_blank"
+   class="cta-button-mobile">
+    <i class="fab fa-whatsapp"></i>
+    <div class="whatsapp-dot"></div>
+</a>
 
                     <!-- BOTÃO MENU MOBILE -->
                     <button class="menu-toggle" id="menuToggle">
@@ -679,10 +689,13 @@ function is_menu_item_active($item_url, $home_url) {
                 </a>
             <?php endforeach; ?>
             
-            <a href="https://wa.me/5586994529292" target="_blank" class="mobile-cta">
-                <i class="fab fa-whatsapp"></i>
-                <span>Conversar no WhatsApp</span>
-            </a>
+            <a href="https://wa.me/558632230619?text=Olá%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações%20😊"
+   onclick="return gtag_report_conversion('https://wa.me/558632230619?text=Olá%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações%20😊');"
+   target="_blank"
+   class="mobile-cta">
+    <i class="fab fa-whatsapp"></i>
+    <span>Conversar no WhatsApp</span>
+</a>
         </div>
     </div>
 

@@ -137,7 +137,7 @@
                         <div class="relative">
                             <input 
                                 type="email" 
-                                placeholder="seu@email.com" 
+                                placeholder="alphadelta.teresina@gmail.com" 
                                 class="w-full md:w-72 px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-900 bg-white"
                                 required
                             >
@@ -157,15 +157,17 @@
                 <div class="text-center mb-6">
                     <h3 class="text-2xl font-bold mb-3">Pronto para simplificar seu digital?</h3>
                     <p class="text-gray-400 mb-6">Conversamos pelo WhatsApp, sem compromisso</p>
-                    <a 
-                        href="https://wa.me/5586994529292"
-                        target="_blank"
-                        class="inline-flex items-center space-x-3 bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white px-8 py-4 rounded-xl text-lg font-bold transition-all duration-300 hover:shadow-xl transform hover:-translate-y-1 group"
-                    >
-                        <i class="fab fa-whatsapp text-xl group-hover:scale-110 transition-transform"></i>
-                        <span>Falar no WhatsApp Agora</span>
-                        <i class="fas fa-arrow-right group-hover:translate-x-2 transition-transform"></i>
-                    </a>
+                   <a 
+    href="https://wa.me/558632230619?text=Olá%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações%20😊"
+    onclick="return gtag_report_conversion('https://wa.me/558632230619?text=Olá%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações%20😊');"
+    target="_blank"
+    class="inline-flex items-center space-x-3 bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white px-8 py-4 rounded-xl text-lg font-bold transition-all duration-300 hover:shadow-xl transform hover:-translate-y-1 group"
+>
+    <i class="fab fa-whatsapp text-xl group-hover:scale-110 transition-transform"></i>
+    <span>Falar no WhatsApp Agora</span>
+    <i class="fas fa-arrow-right group-hover:translate-x-2 transition-transform"></i>
+</a>
+
                 </div>
             </div>
             
@@ -176,7 +178,7 @@
                         <i class="fas fa-map-marker-alt text-blue-400 text-xl"></i>
                     </div>
                     <h4 class="font-bold mb-2">Onde Estamos</h4>
-                    <p class="text-gray-400 text-sm">Codó, Maranhão<br>Atendemos todo Brasil</p>
+                    <p class="text-gray-400 text-sm">Teresina-PI<br>Atendemos todo Brasil</p>
                 </div>
                 
                 <div class="bg-gray-800/50 rounded-xl p-5 text-center md:text-left">
@@ -184,7 +186,7 @@
                         <i class="fab fa-whatsapp text-green-400 text-xl"></i>
                     </div>
                     <h4 class="font-bold mb-2">Atendimento</h4>
-                    <p class="text-gray-400 text-sm">(86) 99452-9292<br>Seg a Sex, 8h às 18h</p>
+                    <p class="text-gray-400 text-sm"> (86) 3223-0619<br>Seg a Sex, 8h às 18h</p>
                 </div>
                 
                 <div class="bg-gray-800/50 rounded-xl p-5 text-center md:text-left">
@@ -192,7 +194,7 @@
                         <i class="fas fa-envelope text-purple-400 text-xl"></i>
                     </div>
                     <h4 class="font-bold mb-2">E-mail</h4>
-                    <p class="text-gray-400 text-sm">contato@deltasolucao.com<br>Respondemos em até 24h</p>
+                    <p class="text-gray-400 text-sm">alphadelta.teresina@gmail.com<br>Respondemos em até 24h</p>
                 </div>
             </div>
             
@@ -392,6 +394,20 @@
         }
     `;
     document.head.appendChild(style);
+    function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-17950525559/ntRDCP-A_vcbEPeQve9C',
+      'value': 1.0,
+      'currency': 'BRL',
+      'event_callback': callback
+  });
+  return false;
+}
     </script>
 </body>
 </html>

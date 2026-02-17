@@ -1,7 +1,5 @@
 // Script básico para menu mobile
 document.addEventListener('DOMContentLoaded', function() {
-    console.log('AlphaDelta Tema carregado');
-    
     // Menu Mobile
     const mobileBtn = document.getElementById('mobileMenuBtn');
     const mobileMenu = document.getElementById('mobileMenu');

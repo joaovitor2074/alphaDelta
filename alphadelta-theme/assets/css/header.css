@@ -11,7 +11,7 @@ body {
 
 /* Corrigir custom logo do WordPress */
 .custom-logo-link img {
-    height: 48px;
+    height: 35px;
     width: auto;
-    max-height: 48px;
+    max-height: 35px;
 }
